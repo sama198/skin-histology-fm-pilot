@@ -1,0 +1,20 @@
+,group,r_frozen,r_multitask,r_colour,r_tumour,r_tumour_colour,blocks_beating_colour,ceiling,molecules_per_patch
+PDCD1,immunotherapy,0.216,0.232,0.153,0.048,0.076,3,0.575,0.363
+CD274,immunotherapy,0.327,0.378,0.362,0.235,0.143,3,0.775,2.253
+CTLA4,immunotherapy,0.444,0.485,0.238,0.309,0.185,4,0.8,2.26
+LAG3,immunotherapy,0.425,0.475,0.34,0.319,0.303,3,0.782,1.956
+TIGIT,immunotherapy,0.476,0.537,0.395,0.389,0.365,4,0.747,1.706
+CD8A,immunotherapy,0.566,0.564,0.556,0.508,0.423,2,0.936,11.445
+CXCL9,immunotherapy,0.453,0.463,0.402,0.344,0.255,3,0.974,37.428
+CXCL10,immunotherapy,0.345,0.319,0.27,0.332,0.22,3,0.972,18.589
+STAT1,immunotherapy,0.39,0.368,0.339,0.206,0.182,3,0.898,68.104
+IDO1,immunotherapy,0.288,0.339,0.244,0.257,0.186,4,0.782,0.717
+DUSP6,targeted (MAPK),0.257,0.201,0.215,0.016,0.151,2,0.738,11.324
+SPRY2,targeted (MAPK),0.461,0.483,0.336,0.376,0.257,3,0.684,4.516
+ETV5,targeted (MAPK),0.63,0.692,0.43,0.295,0.192,4,0.861,18.23
+CCND1,targeted (MAPK),0.591,0.596,0.437,0.244,0.149,4,0.931,46.983
+KIT,targeted (MAPK),0.232,0.284,0.045,0.127,0.062,4,0.802,2.478
+MITF,resistance,0.568,0.688,0.442,0.04,-0.015,4,0.927,31.094
+AXL,resistance,0.34,0.477,0.507,0.362,0.253,2,0.834,6.171
+T cell-inflamed score,immunotherapy,0.715,0.672,0.584,0.573,0.418,3,0.963,
+MAPK activity score,targeted (MAPK),0.517,0.554,0.428,0.413,0.311,3,0.909,

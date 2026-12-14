@@ -1,0 +1,8 @@
+,frozen,diag_only,genes_only,multitask
+melanocytic,0.631,0.656,0.699,0.709
+T cell,0.566,0.472,0.632,0.629
+exhaustion,0.32,0.315,0.336,0.354
+other immune,0.385,0.36,0.436,0.409
+stroma/vessel,0.451,0.457,0.483,0.527
+proliferation,0.24,0.172,0.179,0.189
+DIAGNOSIS bal_acc,0.849,0.881,0.849,0.88

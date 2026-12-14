@@ -1,0 +1,225 @@
+block,encoder,where,gene,group,r
+0,colour,whole,SOX10,melanocytic,0.6431818580524415
+0,colour,whole,MLANA,melanocytic,0.6881860356424128
+0,colour,whole,PRAME,melanocytic,0.677595535039119
+0,colour,whole,MITF,melanocytic,0.570141189995968
+0,colour,whole,DCT,melanocytic,0.6398518158458365
+0,colour,whole,CD3E,T cell,0.42059283497917216
+0,colour,whole,CD8A,T cell,0.34812765788812
+0,colour,whole,CD4,T cell,0.43246089854365516
+0,colour,tumour,SOX10,melanocytic,-0.20255171752602547
+0,colour,tumour,MLANA,melanocytic,0.024877561906650747
+0,colour,tumour,PRAME,melanocytic,0.01947982468330279
+0,colour,tumour,MITF,melanocytic,-0.20263841374322972
+0,colour,tumour,DCT,melanocytic,0.0676580155018139
+0,colour,tumour,CD3E,T cell,0.2517398181403475
+0,colour,tumour,CD8A,T cell,0.26936008480822965
+0,colour,tumour,CD4,T cell,0.3900954407673716
+0,frozen,whole,SOX10,melanocytic,0.6675512557691127
+0,frozen,whole,MLANA,melanocytic,0.7055920784467377
+0,frozen,whole,PRAME,melanocytic,0.7090435903600111
+0,frozen,whole,MITF,melanocytic,0.5441865213031167
+0,frozen,whole,DCT,melanocytic,0.7089849415627465
+0,frozen,whole,CD3E,T cell,0.41039263853008645
+0,frozen,whole,CD8A,T cell,0.3382581573417994
+0,frozen,whole,CD4,T cell,0.6306165964874251
+0,frozen,tumour,SOX10,melanocytic,-0.09021261801923616
+0,frozen,tumour,MLANA,melanocytic,0.215065200750863
+0,frozen,tumour,PRAME,melanocytic,0.08393620485129857
+0,frozen,tumour,MITF,melanocytic,-0.24410587889937857
+0,frozen,tumour,DCT,melanocytic,0.2350223491876828
+0,frozen,tumour,CD3E,T cell,0.48402587485560183
+0,frozen,tumour,CD8A,T cell,0.4519397721323193
+0,frozen,tumour,CD4,T cell,0.4591042918776598
+0,genes_only,whole,SOX10,melanocytic,0.7054126705522925
+0,genes_only,whole,MLANA,melanocytic,0.780864952247827
+0,genes_only,whole,PRAME,melanocytic,0.7838086792557889
+0,genes_only,whole,MITF,melanocytic,0.692415928452439
+0,genes_only,whole,DCT,melanocytic,0.7550929412019112
+0,genes_only,whole,CD3E,T cell,0.5389614276029142
+0,genes_only,whole,CD8A,T cell,0.40112706014511074
+0,genes_only,whole,CD4,T cell,0.6841716029024575
+0,genes_only,tumour,SOX10,melanocytic,-0.04004790255062498
+0,genes_only,tumour,MLANA,melanocytic,0.1349556693115466
+0,genes_only,tumour,PRAME,melanocytic,0.31250472731264106
+0,genes_only,tumour,MITF,melanocytic,-0.03143254629594677
+0,genes_only,tumour,DCT,melanocytic,0.2344871149162283
+0,genes_only,tumour,CD3E,T cell,0.5953160264497572
+0,genes_only,tumour,CD8A,T cell,0.5338621649518458
+0,genes_only,tumour,CD4,T cell,0.5752640682673966
+0,multitask,whole,SOX10,melanocytic,0.6987187249273109
+0,multitask,whole,MLANA,melanocytic,0.7517904357553407
+0,multitask,whole,PRAME,melanocytic,0.7714414764385568
+0,multitask,whole,MITF,melanocytic,0.6563549392787449
+0,multitask,whole,DCT,melanocytic,0.7513913511023834
+0,multitask,whole,CD3E,T cell,0.48914545680983057
+0,multitask,whole,CD8A,T cell,0.38016355057715034
+0,multitask,whole,CD4,T cell,0.6769750242985658
+0,multitask,tumour,SOX10,melanocytic,-0.09464272358500063
+0,multitask,tumour,MLANA,melanocytic,0.12163654142464787
+0,multitask,tumour,PRAME,melanocytic,0.25592282579285336
+0,multitask,tumour,MITF,melanocytic,-0.1044906661508731
+0,multitask,tumour,DCT,melanocytic,0.32663388069441057
+0,multitask,tumour,CD3E,T cell,0.5486836488901463
+0,multitask,tumour,CD8A,T cell,0.5056809512159678
+0,multitask,tumour,CD4,T cell,0.5541835594429056
+1,colour,whole,SOX10,melanocytic,0.757796484423717
+1,colour,whole,MLANA,melanocytic,0.7517770379840231
+1,colour,whole,PRAME,melanocytic,0.7718332099138154
+1,colour,whole,MITF,melanocytic,0.7334609341770415
+1,colour,whole,DCT,melanocytic,0.6693060290895192
+1,colour,whole,CD3E,T cell,0.8584324506614736
+1,colour,whole,CD8A,T cell,0.8291357687837503
+1,colour,whole,CD4,T cell,0.7967575963123475
+1,colour,tumour,SOX10,melanocytic,0.24471474100948376
+1,colour,tumour,MLANA,melanocytic,0.22258165128284566
+1,colour,tumour,PRAME,melanocytic,0.4549033003547075
+1,colour,tumour,MITF,melanocytic,0.20839207145275457
+1,colour,tumour,DCT,melanocytic,-0.005750118258209546
+1,colour,tumour,CD3E,T cell,0.6036556121987616
+1,colour,tumour,CD8A,T cell,0.573161567367567
+1,colour,tumour,CD4,T cell,0.5624773022764349
+1,frozen,whole,SOX10,melanocytic,0.7428400924321695
+1,frozen,whole,MLANA,melanocytic,0.7619706216194356
+1,frozen,whole,PRAME,melanocytic,0.7631644100870931
+1,frozen,whole,MITF,melanocytic,0.7318321666125185
+1,frozen,whole,DCT,melanocytic,0.6904080548812531
+1,frozen,whole,CD3E,T cell,0.8354219646975858
+1,frozen,whole,CD8A,T cell,0.818388864586774
+1,frozen,whole,CD4,T cell,0.7914675010016187
+1,frozen,tumour,SOX10,melanocytic,0.1291306146129066
+1,frozen,tumour,MLANA,melanocytic,0.18639788278180994
+1,frozen,tumour,PRAME,melanocytic,0.30950590529737765
+1,frozen,tumour,MITF,melanocytic,0.15535810620804877
+1,frozen,tumour,DCT,melanocytic,0.12279614349866866
+1,frozen,tumour,CD3E,T cell,0.5653209730474845
+1,frozen,tumour,CD8A,T cell,0.5497043901680256
+1,frozen,tumour,CD4,T cell,0.45731161617054955
+1,genes_only,whole,SOX10,melanocytic,0.8115359305799068
+1,genes_only,whole,MLANA,melanocytic,0.821575343436825
+1,genes_only,whole,PRAME,melanocytic,0.8225856870753908
+1,genes_only,whole,MITF,melanocytic,0.792498026425221
+1,genes_only,whole,DCT,melanocytic,0.770040646151219
+1,genes_only,whole,CD3E,T cell,0.8840688301047294
+1,genes_only,whole,CD8A,T cell,0.8513446789356268
+1,genes_only,whole,CD4,T cell,0.8284069967270812
+1,genes_only,tumour,SOX10,melanocytic,0.1932752798733771
+1,genes_only,tumour,MLANA,melanocytic,0.23239223634722542
+1,genes_only,tumour,PRAME,melanocytic,0.3148757857191667
+1,genes_only,tumour,MITF,melanocytic,0.17661817677446462
+1,genes_only,tumour,DCT,melanocytic,0.11026987558757878
+1,genes_only,tumour,CD3E,T cell,0.6950361466851545
+1,genes_only,tumour,CD8A,T cell,0.5964925579378769
+1,genes_only,tumour,CD4,T cell,0.5700359860366131
+1,multitask,whole,SOX10,melanocytic,0.8033992750016021
+1,multitask,whole,MLANA,melanocytic,0.8100347963974922
+1,multitask,whole,PRAME,melanocytic,0.8275900950513632
+1,multitask,whole,MITF,melanocytic,0.7977248640346299
+1,multitask,whole,DCT,melanocytic,0.777759787046342
+1,multitask,whole,CD3E,T cell,0.8768370978107499
+1,multitask,whole,CD8A,T cell,0.8435082401332634
+1,multitask,whole,CD4,T cell,0.8356401823874092
+1,multitask,tumour,SOX10,melanocytic,0.17076689122795463
+1,multitask,tumour,MLANA,melanocytic,0.2394363822819912
+1,multitask,tumour,PRAME,melanocytic,0.35210330023163894
+1,multitask,tumour,MITF,melanocytic,0.16247597775034714
+1,multitask,tumour,DCT,melanocytic,0.12660005000757377
+1,multitask,tumour,CD3E,T cell,0.6708752129357823
+1,multitask,tumour,CD8A,T cell,0.5855552788173388
+1,multitask,tumour,CD4,T cell,0.5881698806747653
+2,colour,whole,SOX10,melanocytic,0.4639318746150468
+2,colour,whole,MLANA,melanocytic,0.41641992612529294
+2,colour,whole,PRAME,melanocytic,0.5006288201761591
+2,colour,whole,MITF,melanocytic,0.4295447510298967
+2,colour,whole,DCT,melanocytic,0.32073244860266525
+2,colour,whole,CD3E,T cell,0.5241423499113513
+2,colour,whole,CD8A,T cell,0.314979182588428
+2,colour,whole,CD4,T cell,0.33054534923220735
+2,frozen,whole,SOX10,melanocytic,0.3789802166602817
+2,frozen,whole,MLANA,melanocytic,0.518094040784752
+2,frozen,whole,PRAME,melanocytic,0.45222453564905585
+2,frozen,whole,MITF,melanocytic,0.2811573453207948
+2,frozen,whole,DCT,melanocytic,0.33931183131548065
+2,frozen,whole,CD3E,T cell,0.005745452426939151
+2,frozen,whole,CD8A,T cell,0.4041259450224139
+2,frozen,whole,CD4,T cell,0.21663374744751485
+2,genes_only,whole,SOX10,melanocytic,0.47777833593643054
+2,genes_only,whole,MLANA,melanocytic,0.5456647853527711
+2,genes_only,whole,PRAME,melanocytic,0.4274225151243443
+2,genes_only,whole,MITF,melanocytic,0.41428588693937257
+2,genes_only,whole,DCT,melanocytic,0.38021348535168914
+2,genes_only,whole,CD3E,T cell,0.3492376995845444
+2,genes_only,whole,CD8A,T cell,0.03969793109387841
+2,genes_only,whole,CD4,T cell,0.5899859126005524
+2,multitask,whole,SOX10,melanocytic,0.5111084652662067
+2,multitask,whole,MLANA,melanocytic,0.5548476414243068
+2,multitask,whole,PRAME,melanocytic,0.5340120714909995
+2,multitask,whole,MITF,melanocytic,0.5033331213203897
+2,multitask,whole,DCT,melanocytic,0.449927614293103
+2,multitask,whole,CD3E,T cell,0.3626283685031595
+2,multitask,whole,CD8A,T cell,0.3017485758487797
+2,multitask,whole,CD4,T cell,0.3760100661151683
+3,colour,whole,SOX10,melanocytic,0.10937385308632769
+3,colour,whole,MLANA,melanocytic,0.1655669020823256
+3,colour,whole,PRAME,melanocytic,0.10478381136718602
+3,colour,whole,MITF,melanocytic,0.03462195091992933
+3,colour,whole,DCT,melanocytic,0.18970550359617983
+3,colour,whole,CD3E,T cell,0.6706463641493094
+3,colour,whole,CD8A,T cell,0.7320906724600523
+3,colour,whole,CD4,T cell,0.6001311447906124
+3,colour,tumour,SOX10,melanocytic,0.14213604044070757
+3,colour,tumour,MLANA,melanocytic,0.28502244386483633
+3,colour,tumour,PRAME,melanocytic,0.10529411065957064
+3,colour,tumour,MITF,melanocytic,-0.051512372711498514
+3,colour,tumour,DCT,melanocytic,0.05625645881407849
+3,colour,tumour,CD3E,T cell,0.3806320246139666
+3,colour,tumour,CD8A,T cell,0.42553850294720863
+3,colour,tumour,CD4,T cell,0.2535250244638456
+3,frozen,whole,SOX10,melanocytic,0.6785439726699815
+3,frozen,whole,MLANA,melanocytic,0.793764203550611
+3,frozen,whole,PRAME,melanocytic,0.7145843019992212
+3,frozen,whole,MITF,melanocytic,0.7166928598073034
+3,frozen,whole,DCT,melanocytic,0.7182505295563892
+3,frozen,whole,CD3E,T cell,0.8128466513127297
+3,frozen,whole,CD8A,T cell,0.7033734881406114
+3,frozen,whole,CD4,T cell,0.8268518664366314
+3,frozen,tumour,SOX10,melanocytic,0.08399873534372523
+3,frozen,tumour,MLANA,melanocytic,0.35471155736944643
+3,frozen,tumour,PRAME,melanocytic,-0.048875191844486916
+3,frozen,tumour,MITF,melanocytic,0.049860572870155453
+3,frozen,tumour,DCT,melanocytic,0.24842883991425682
+3,frozen,tumour,CD3E,T cell,0.41959713984674646
+3,frozen,tumour,CD8A,T cell,0.4356307118335483
+3,frozen,tumour,CD4,T cell,0.47705703229643914
+3,genes_only,whole,SOX10,melanocytic,0.7593342570440698
+3,genes_only,whole,MLANA,melanocytic,0.8567494545017194
+3,genes_only,whole,PRAME,melanocytic,0.7972724200057544
+3,genes_only,whole,MITF,melanocytic,0.7958903073168118
+3,genes_only,whole,DCT,melanocytic,0.7823106578581386
+3,genes_only,whole,CD3E,T cell,0.8293345884098542
+3,genes_only,whole,CD8A,T cell,0.7411652744801751
+3,genes_only,whole,CD4,T cell,0.8517207963144332
+3,genes_only,tumour,SOX10,melanocytic,-0.05751019433206462
+3,genes_only,tumour,MLANA,melanocytic,0.4164117503605247
+3,genes_only,tumour,PRAME,melanocytic,0.08374584963370489
+3,genes_only,tumour,MITF,melanocytic,0.011746494069652022
+3,genes_only,tumour,DCT,melanocytic,0.3343395939753308
+3,genes_only,tumour,CD3E,T cell,0.48344440475418154
+3,genes_only,tumour,CD8A,T cell,0.45062765489431905
+3,genes_only,tumour,CD4,T cell,0.5091350094483219
+3,multitask,whole,SOX10,melanocytic,0.7560368878276638
+3,multitask,whole,MLANA,melanocytic,0.858849082884558
+3,multitask,whole,PRAME,melanocytic,0.7941421615928869
+3,multitask,whole,MITF,melanocytic,0.7933845496943975
+3,multitask,whole,DCT,melanocytic,0.7787621050102811
+3,multitask,whole,CD3E,T cell,0.8244787489602112
+3,multitask,whole,CD8A,T cell,0.7303312227010514
+3,multitask,whole,CD4,T cell,0.8542943072115143
+3,multitask,tumour,SOX10,melanocytic,-0.040558115479277644
+3,multitask,tumour,MLANA,melanocytic,0.4094631671848322
+3,multitask,tumour,PRAME,melanocytic,0.03636391925470735
+3,multitask,tumour,MITF,melanocytic,0.06198298674568943
+3,multitask,tumour,DCT,melanocytic,0.30776701264306405
+3,multitask,tumour,CD3E,T cell,0.4623724838399647
+3,multitask,tumour,CD8A,T cell,0.43390920566362073
+3,multitask,tumour,CD4,T cell,0.5130022082992108
